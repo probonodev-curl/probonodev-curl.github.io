@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Kumar Vaibhav — Backend Engineer | Java, Python, AI &amp; Retrieval</title>
+  <meta name="description" content="Backend Engineer specializing in Java (Spring Boot), Python (FastAPI), Node.js, production LLM gateways, and BM25 search engines." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-dot"></span>
+        <span class="brand-text">shubham<span class="mono-dim">.backend</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#playground">Live Systems</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Stack</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="copyEmailBtn" class="btn btn-ghost btn-sm" type="button" data-email="shubhamkumarvaibhav097@gmail.com">
+          <span class="mono">Copy Email</span>
+        </button>
+        <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          GitHub
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span class="mono">HTTP 200 OK · BANGALORE · OPEN TO BACKEND &amp; AI ROLES</span>
+          </div>
+
+          <h1>
+            I build <span class="text-gradient">production-minded backends</span> for LLM inference &amp; search.
+          </h1>
+
+          <p class="hero-subtitle">
+            I’m <strong>Shubham Kumar Vaibhav</strong> — a Backend Engineer working across
+            <strong>Java (Spring Boot)</strong>, <strong>Python (FastAPI)</strong>, and <strong>Node.js (Express)</strong>.
+            With 8 months of internship experience at <strong>Go Academy</strong>, I focus on systems where
+            latency, cost guardrails, clean layering, and retrieval accuracy actually matter.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#playground" class="btn btn-primary">
+              <span>Inspect Live Architecture</span>
+              <span aria-hidden="true">→</span>
+            </a>
+            <a href="mailto:shubhamkumarvaibhav097@gmail.com" class="btn btn-secondary">
+              Get in Touch
+            </a>
+          </div>
+
+          <div class="signal-strip">
+            <div class="signal-card">
+              <div class="signal-value mono">8 Months</div>
+              <div class="signal-label">Backend Intern @ Go Academy</div>
+            </div>
+            <div class="signal-card">
+              <div class="signal-value mono">429 / 402</div>
+              <div class="signal-label">Redis Rate &amp; Budget Guards</div>
+            </div>
+            <div class="signal-card">
+              <div class="signal-value mono">BM25 + Index</div>
+              <div class="signal-label">Java Search Ranking Engine</div>
+            </div>
+            <div class="signal-card">
+              <div class="signal-value mono">8.16 CGPA</div>
+              <div class="signal-label">B.Tech ECE (2018–2022)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Terminal Candidate Contract -->
+        <aside class="terminal-card" aria-label="Candidate API Response">
+          <div class="terminal-header">
+            <div class="window-dots" aria-hidden="true">
+              <span class="dot red"></span>
+              <span class="dot amber"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title mono">GET /v1/candidates/shubham</span>
+            <button id="copyCurlBtn" class="copy-chip mono" type="button" title="Copy curl command">
+              copy curl
+            </button>
+          </div>
+          <pre class="terminal-body mono"><code><span class="c-dim">$ curl -s https://api.shubham.dev/v1/profile | jq</span>
+
+{
+  <span class="c-key">"name"</span>: <span class="c-str">"Shubham Kumar Vaibhav"</span>,
+  <span class="c-key">"role"</span>: <span class="c-str">"Backend Engineer | AI &amp; Retrieval"</span>,
+  <span class="c-key">"location"</span>: <span class="c-str">"Bangalore, Karnataka"</span>,
+  <span class="c-key">"core_languages"</span>: [<span class="c-str">"Java"</span>, <span class="c-str">"Python"</span>, <span class="c-str">"JavaScript"</span>, <span class="c-str">"SQL"</span>],
+  <span class="c-key">"systems_built"</span>: {
+    <span class="c-key">"llm_gateway"</span>: <span class="c-str">"FastAPI + Redis + Ollama + pytest"</span>,
+    <span class="c-key">"search_engine"</span>: <span class="c-str">"Java + Spring Boot + BM25"</span>,
+    <span class="c-key">"realtime_chat"</span>: <span class="c-str">"Spring Boot + WebSocket + JavaFX"</span>
+  },
+  <span class="c-key">"engineering_mindset"</span>: [
+    <span class="c-str">"SHA-256 hashed secrets"</span>,
+    <span class="c-str">"Deterministic temp=0 caching"</span>,
+    <span class="c-str">"Mocked CI without live LLM"</span>
+  ],
+  <span class="c-key">"available"</span>: <span class="c-bool">true</span>
+}</code></pre>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Interactive Systems Playground -->
+    <section id="playground" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow mono">01 / INTERACTIVE ARCHITECTURE CONSOLE</span>
+          <h2>Don’t just read my resume — test how my systems behave.</h2>
+          <p class="section-desc">
+            Switch between two interactive simulations modeled directly on my flagship projects: the
+            <strong>LLM Gateway guardrail pipeline</strong> and the <strong>BM25 inverted-index search engine</strong>.
+          </p>
+        </div>
+        <div class="tab-switch" role="tablist" aria-label="System Simulators">
+          <button class="tab-btn active" role="tab" aria-selected="true" data-tab="gateway">
+            LLM Gateway Simulator
+          </button>
+          <button class="tab-btn" role="tab" aria-selected="false" data-tab="bm25">
+            Live BM25 Search Engine
+          </button>
+        </div>
+      </div>
+
+      <!-- Tab 1: LLM Gateway Simulator -->
+      <div id="tab-gateway" class="playground-panel active">
+        <div class="scenario-bar">
+          <span class="mono scenario-label">Simulate Request Scenario:</span>
+          <div class="scenario-buttons" id="scenarioButtons">
+            <button class="scenario-btn active" data-scenario="fresh">200 OK · Ollama Inference</button>
+            <button class="scenario-btn" data-scenario="cache">200 OK · Redis Cache (temp=0)</button>
+            <button class="scenario-btn" data-scenario="ratelimit">429 · Redis Rate Limit</button>
+            <button class="scenario-btn" data-scenario="budget">402 · Monthly Budget Cap</button>
+            <button class="scenario-btn" data-scenario="fallback">200 OK · Backoff + Fallback</button>
+          </div>
+        </div>
+
+        <div class="pipeline-track" id="pipelineTrack" aria-label="LLM Gateway Pipeline Stages">
+          <div class="pipe-node" data-step="auth">
+            <span class="pipe-idx mono">01</span>
+            <div class="pipe-title">API Key Auth</div>
+            <div class="pipe-sub mono">SHA-256 Lookup</div>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-node" data-step="ratelimit">
+            <span class="pipe-idx mono">02</span>
+            <div class="pipe-title">Rate Limiter</div>
+            <div class="pipe-sub mono">Atomic Redis Counter</div>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-node" data-step="budget">
+            <span class="pipe-idx mono">03</span>
+            <div class="pipe-title">Budget Guard</div>
+            <div class="pipe-sub mono">Monthly Token Cap</div>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-node" data-step="cache">
+            <span class="pipe-idx mono">04</span>
+            <div class="pipe-title">Response Cache</div>
+            <div class="pipe-sub mono">Redis (temp = 0)</div>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-node" data-step="model">
+            <span class="pipe-idx mono">05</span>
+            <div class="pipe-title">Ollama / Cloud</div>
+            <div class="pipe-sub mono">Exp. Backoff + Fallback</div>
+          </div>
+          <div class="pipe-arrow" aria-hidden="true">→</div>
+          <div class="pipe-node" data-step="ledger">
+            <span class="pipe-idx mono">06</span>
+            <div class="pipe-title">Usage Ledger</div>
+            <div class="pipe-sub mono">SQLite Token + Cost</div>
+          </div>
+        </div>
+
+        <div class="simulator-output">
+          <div class="sim-card">
+            <div class="sim-card-head">
+              <span class="mono">SIMULATED HTTP RESPONSE</span>
+              <span id="simStatusBadge" class="status-badge ok mono">200 OK</span>
+            </div>
+            <pre id="simResponseCode" class="sim-code mono"></pre>
+          </div>
+          <div class="sim-card">
+            <div class="sim-card-head">
+              <span class="mono">WHY I BUILT IT THIS WAY</span>
+              <span class="mono c-dim">Design Rationale</span>
+            </div>
+            <div id="simRationale" class="sim-rationale"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab 2: Live BM25 Search Engine -->
+      <div id="tab-bm25" class="playground-panel">
+        <div class="bm25-controls">
+          <div class="search-input-wrap">
+            <span class="mono search-prefix">GET /search?q=</span>
+            <input
+              id="bm25Query"
+              type="text"
+              value="redis rate limit cache"
+              placeholder="Try: bm25 inverted index, websocket jwt, spring boot mysql..."
+              aria-label="Search Shubham's engineering portfolio with BM25"
+            />
+          </div>
+          <div class="quick-queries">
+            <span class="mono c-dim">Try:</span>
+            <button class="q-chip mono" data-query="redis rate limit cache">redis rate limit cache</button>
+            <button class="q-chip mono" data-query="bm25 inverted index java">bm25 inverted index java</button>
+            <button class="q-chip mono" data-query="websocket jwt authentication">websocket jwt authentication</button>
+            <button class="q-chip mono" data-query="spring boot mysql jpa">spring boot mysql jpa</button>
+          </div>
+        </div>
+
+        <div class="bm25-grid">
+          <div class="sim-card">
+            <div class="sim-card-head">
+              <span class="mono">TEXT PIPELINE &amp; INVERTED INDEX</span>
+              <span class="mono c-dim">k1 = 1.5 · b = 0.75</span>
+            </div>
+            <div id="bm25PipelineInfo" class="bm25-pipeline"></div>
+          </div>
+          <div class="sim-card">
+            <div class="sim-card-head">
+              <span class="mono">RANKED DOCUMENTS (BM25 SCORE)</span>
+              <span id="bm25MatchCount" class="mono c-emerald"></span>
+            </div>
+            <div id="bm25Results" class="bm25-results"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Philosophy -->
+    <section class="section container">
+      <div class="section-head-simple">
+        <span class="eyebrow mono">02 / ENGINEERING PRINCIPLES</span>
+        <h2>How I approach backend systems.</h2>
+      </div>
+      <div class="principles-grid">
+        <article class="principle-card">
+          <span class="principle-num mono">01</span>
+          <h3>Security before convenience</h3>
+          <p>
+            API keys in my LLM Gateway are stored exclusively as <strong>SHA-256 hashes</strong> with a protected admin
+            issuance endpoint; REST services enforce <strong>JWT + bcrypt</strong> route middleware.
+          </p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-num mono">02</span>
+          <h3>Protect downstream &amp; spend</h3>
+          <p>
+            LLM calls are expensive and slow. I pair <strong>atomic Redis rate counters</strong> (`429 Retry-After`),
+            <strong>monthly budget gates</strong> (`402`), and <strong>deterministic `temp=0` caching</strong>.
+          </p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-num mono">03</span>
+          <h3>Clean layered separation</h3>
+          <p>
+            From Go Academy’s Node/MongoDB services to Spring Boot APIs, I separate <strong>Controller → Service → Repository</strong>
+            with centralized exception handling and request validation.
+          </p>
+        </article>
+        <article class="principle-card">
+          <span class="principle-num mono">04</span>
+          <h3>Verifiable without live infra</h3>
+          <p>
+            I write deterministic <strong>pytest suites that run without a live LLM</strong> and explicitly document design
+            decisions and known limitations so teammates can ship with confidence.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section container">
+      <div class="section-head-simple">
+        <span class="eyebrow mono">03 / WORK EXPERIENCE</span>
+        <h2>Production internship experience.</h2>
+      </div>
+
+      <article class="exp-card">
+        <div class="exp-top">
+          <div>
+            <h3>Software Developer Intern (Backend)</h3>
+            <p class="exp-company">Go Academy · Node.js, Express.js, MongoDB, WebSocket</p>
+          </div>
+          <span class="exp-date mono">Oct 2023 – Jun 2024 (8 Months)</span>
+        </div>
+        <ul class="exp-list">
+          <li>Developed backend REST APIs with <strong>Node.js, Express.js, and MongoDB</strong>, delivering full CRUD operations structured in a layered <strong>Controller, Service, Repository</strong> architecture.</li>
+          <li>Implemented authentication and authorization using <strong>JWT and bcrypt</strong> password hashing with middleware protecting restricted endpoints.</li>
+          <li>Built <strong>real-time messaging</strong> features powered by <strong>WebSocket</strong> communication across multiple concurrent users.</li>
+          <li>Added <strong>region-based and relevance-based search &amp; filtering</strong> to help users locate data quickly.</li>
+          <li>Standardized <strong>request validation</strong> and <strong>centralized exception handling</strong>, validating API behavior thoroughly with Postman.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow mono">04 / SELECTED SYSTEMS &amp; PROJECTS</span>
+          <h2>Built from first principles.</h2>
+        </div>
+        <div class="filter-pills" id="projectFilters">
+          <button class="filter-pill active" data-filter="all">All (4)</button>
+          <button class="filter-pill" data-filter="ai">AI &amp; Search</button>
+          <button class="filter-pill" data-filter="java">Java &amp; Spring</button>
+          <button class="filter-pill" data-filter="node">Node.js &amp; Web</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <article class="project-card featured" data-category="ai">
+          <div class="project-top">
+            <span class="project-tag mono">FLAGSHIP · AI INFRASTRUCTURE</span>
+            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+          </div>
+          <h3>LLM Gateway</h3>
+          <p class="project-summary">
+            A production-style proxy sitting between client applications and local/cloud LLMs (Ollama + optional cloud fallback)
+            built to solve auth, rate abuse, deterministic latency, and cost runaway.
+          </p>
+          <ul class="project-bullets">
+            <li>SHA-256 hashed API-key authentication with protected admin key-issuance endpoint.</li>
+            <li>Atomic Redis per-key rate limiting (HTTP <code>429</code> + <code>Retry-After</code>) &amp; deterministic (<code>temperature=0</code>) response caching.</li>
+            <li>Exponential backoff retries, optional cloud-model fallback, and monthly token/cost caps (HTTP <code>402</code>) + usage endpoint.</li>
+            <li>Mocked <code>pytest</code> suite runnable without a real LLM, plus documented trade-offs and known limitations.</li>
+          </ul>
+          <div class="tech-tags mono">
+            <span>Python</span><span>FastAPI</span><span>Redis</span><span>SQLite</span><span>Ollama</span><span>pytest</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card featured" data-category="ai java">
+          <div class="project-top">
+            <span class="project-tag mono">FLAGSHIP · INFORMATION RETRIEVAL</span>
+            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+          </div>
+          <h3>Search Engine (BM25 Ranking)</h3>
+          <p class="project-summary">
+            An information retrieval engine written from scratch in Java using an inverted index for fast posting-list lookup
+            and BM25 probabilistic relevance ranking.
+          </p>
+          <ul class="project-bullets">
+            <li>Custom inverted index mapping normalized terms to document posting lists for fast retrieval.</li>
+            <li>BM25 scoring incorporating term frequency saturation and document length normalization.</li>
+            <li>Text analysis pipeline (tokenization, lowercasing, stop-word removal) exposed via a Spring Boot REST API.</li>
+          </ul>
+          <div class="tech-tags mono">
+            <span>Java</span><span>Spring Boot</span><span>BM25</span><span>Inverted Index</span><span>REST API</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project-card" data-category="java">
+          <div class="project-top">
+            <span class="project-tag mono">REAL-TIME SYSTEMS</span>
+            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+          </div>
+          <h3>Real-Time Chat Application</h3>
+          <p class="project-summary">
+            Full-duplex desktop messaging system pairing a JavaFX desktop client with a Spring Boot backend over WebSockets and REST.
+          </p>
+          <ul class="project-bullets">
+            <li>Bi-directional WebSocket message delivery alongside REST endpoints for history &amp; session flows.</li>
+            <li>Persistent database storage for chat history across user sessions.</li>
+          </ul>
+          <div class="tech-tags mono">
+            <span>Java</span><span>Spring Boot</span><span>JavaFX</span><span>WebSocket</span><span>REST</span>
+          </div>
+        </article>
+
+        <!-- Project 4 -->
+        <article class="project-card" data-category="java node">
+          <div class="project-top">
+            <span class="project-tag mono">DOMAIN BACKENDS</span>
+            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+          </div>
+          <h3>Student, Food &amp; Event Backends</h3>
+          <p class="project-summary">
+            Three focused domain services built to master relational persistence in Java and document-driven REST APIs in Node.js.
+          </p>
+          <ul class="project-bullets">
+            <li><strong>Student Management System:</strong> Spring Boot REST backend backed by JPA and MySQL.</li>
+            <li><strong>Food Ordering &amp; Event Management Apps:</strong> Node.js + Express + MongoDB backends with CRUD and region-based filtering.</li>
+          </ul>
+          <div class="tech-tags mono">
+            <span>Spring Boot</span><span>JPA</span><span>MySQL</span><span>Node.js</span><span>Express</span><span>MongoDB</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills & Education -->
+    <section id="skills" class="section container">
+      <div class="section-head-simple">
+        <span class="eyebrow mono">05 / TECHNICAL TOOLKIT &amp; EDUCATION</span>
+        <h2>Stack &amp; foundations.</h2>
+      </div>
+
+      <div class="skills-layout">
+        <div class="skills-matrix">
+          <div class="skill-group">
+            <h3 class="mono">Backend &amp; APIs</h3>
+            <div class="skill-pills">
+              <span>Python</span><span>FastAPI</span><span>Java</span><span>Spring Boot</span>
+              <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>JWT</span>
+              <span>WebSocket</span><span>SQL</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">AI / LLM &amp; Retrieval</h3>
+            <div class="skill-pills">
+              <span>Ollama (Local LLMs)</span><span>LLM API Integration</span><span>Response Caching</span>
+              <span>Rate Limiting</span><span>BM25 Ranking</span><span>Inverted Index</span>
+              <span>Information Retrieval</span><span>Pandas</span><span>NumPy</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">Databases &amp; Cloud</h3>
+            <div class="skill-pills">
+              <span>Redis</span><span>MongoDB</span><span>MySQL</span><span>SQLite</span>
+              <span>Oracle SQL</span><span>AWS S3</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <h3 class="mono">Testing &amp; Tooling</h3>
+            <div class="skill-pills">
+              <span>pytest</span><span>Docker</span><span>Postman</span><span>Git</span><span>GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="edu-card">
+          <span class="eyebrow mono">EDUCATION</span>
+          <h3>B.Tech in Electronics &amp; Communication Engineering</h3>
+          <p class="edu-school">Saharsa College of Engineering · Saharsa, Bihar</p>
+          <div class="edu-meta mono">
+            <span>2018 – 2022</span>
+            <span class="edu-cgpa">CGPA: 8.16</span>
+          </div>
+          <hr class="divider" />
+          <span class="eyebrow mono">DIRECT CONTACT</span>
+          <ul class="contact-list">
+            <li><span class="c-dim mono">Email:</span> <a href="mailto:shubhamkumarvaibhav097@gmail.com">shubhamkumarvaibhav097@gmail.com</a></li>
+            <li><span class="c-dim mono">Phone:</span> <a href="tel:+918271555574">+91 82715 55574</a></li>
+            <li><span class="c-dim mono">Base:</span> Bangalore, Karnataka</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-inner">
+      <div>
+        <strong>Shubham Kumar Vaibhav</strong>
+        <span class="c-dim"> · Backend Engineer (Java, Python, AI &amp; Retrieval)</span>
+      </div>
+      <div class="footer-links mono">
+        <a href="mailto:shubhamkumarvaibhav097@gmail.com">Email</a>
+        <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
+
