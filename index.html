@@ -58,7 +58,7 @@
           <p class="hero-subtitle">
             I’m <strong>Shubham Kumar Vaibhav</strong> — a Backend Engineer working across
             <strong>Java (Spring Boot)</strong>, <strong>Python (FastAPI)</strong>, and <strong>Node.js (Express)</strong>.
-            With 8 months of internship experience at <strong>Go Academy</strong>, I focus on systems where
+            I focus on systems where
             latency, cost guardrails, clean layering, and retrieval accuracy actually matter.
           </p>
 
@@ -74,8 +74,8 @@
 
           <div class="signal-strip">
             <div class="signal-card">
-              <div class="signal-value mono">8 Months</div>
-              <div class="signal-label">Backend Intern @ Go Academy</div>
+              <div class="signal-value mono">Kafka + Redis</div>
+              <div class="signal-label">Event-Driven Lab Reports</div>
             </div>
             <div class="signal-card">
               <div class="signal-value mono">429 / 402</div>
@@ -115,7 +115,7 @@
   <span class="c-key">"systems_built"</span>: {
     <span class="c-key">"llm_gateway"</span>: <span class="c-str">"FastAPI + Redis + Ollama + pytest"</span>,
     <span class="c-key">"search_engine"</span>: <span class="c-str">"Java + Spring Boot + BM25"</span>,
-    <span class="c-key">"realtime_chat"</span>: <span class="c-str">"Spring Boot + WebSocket + JavaFX"</span>
+    <span class="c-key">"medipulse"</span>: <span class="c-str">"Spring Boot + Kafka + Redis"</span>
   },
   <span class="c-key">"engineering_mindset"</span>: [
     <span class="c-str">"SHA-256 hashed secrets"</span>,
@@ -305,7 +305,7 @@
     <section id="experience" class="section container">
       <div class="section-head-simple">
         <span class="eyebrow mono">03 / WORK EXPERIENCE</span>
-        <h2>Production internship experience.</h2>
+        <h2>Backend experience.</h2>
       </div>
 
       <article class="exp-card">
@@ -314,7 +314,6 @@
             <h3>Software Developer Intern (Backend)</h3>
             <p class="exp-company">Go Academy · Node.js, Express.js, MongoDB, WebSocket</p>
           </div>
-          <span class="exp-date mono">Oct 2023 – Jun 2024 (8 Months)</span>
         </div>
         <ul class="exp-list">
           <li>Developed backend REST APIs with <strong>Node.js, Express.js, and MongoDB</strong>, delivering full CRUD operations structured in a layered <strong>Controller, Service, Repository</strong> architecture.</li>
@@ -334,7 +333,7 @@
           <h2>Built from first principles.</h2>
         </div>
         <div class="filter-pills" id="projectFilters">
-          <button class="filter-pill active" data-filter="all">All (4)</button>
+          <button class="filter-pill active" data-filter="all">All (6)</button>
           <button class="filter-pill" data-filter="ai">AI &amp; Search</button>
           <button class="filter-pill" data-filter="java">Java &amp; Spring</button>
           <button class="filter-pill" data-filter="node">Node.js &amp; Web</button>
@@ -346,7 +345,7 @@
         <article class="project-card featured" data-category="ai">
           <div class="project-top">
             <span class="project-tag mono">FLAGSHIP · AI INFRASTRUCTURE</span>
-            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+            <a href="https://github.com/probonodev-curl/llm-gateway" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
           </div>
           <h3>LLM Gateway</h3>
           <p class="project-summary">
@@ -368,7 +367,7 @@
         <article class="project-card featured" data-category="ai java">
           <div class="project-top">
             <span class="project-tag mono">FLAGSHIP · INFORMATION RETRIEVAL</span>
-            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+            <a href="https://github.com/probonodev-curl/search_Engine_BM25" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
           </div>
           <h3>Search Engine (BM25 Ranking)</h3>
           <p class="project-summary">
@@ -381,27 +380,42 @@
             <li>Text analysis pipeline (tokenization, lowercasing, stop-word removal) exposed via a Spring Boot REST API.</li>
           </ul>
           <div class="tech-tags mono">
-            <span>Java</span><span>Spring Boot</span><span>BM25</span><span>Inverted Index</span><span>REST API</span>
+            <span>Java</span><span>Spring Boot</span><span>JPA</span><span>H2</span><span>BM25</span><span>Inverted Index</span><span>REST API</span>
           </div>
         </article>
 
         <!-- Project 3 -->
+        <article class="project-card" data-category="ai java">
+          <div class="project-top">
+            <span class="project-tag mono">EVENT-DRIVEN · AI</span>
+            <a href="https://github.com/probonodev-curl/Medipulse" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+          </div>
+          <h3>MediPulse</h3>
+          <p class="project-summary">Lab report platform that flags abnormal results and writes plain-language explanations. Uses synthetic data only.</p>
+          <ul class="project-bullets"><li>Asynchronous ingestion with idempotency keys, over Kafka or in-memory.</li><li>Strategy-based rule engine for abnormal and critical values.</li><li>Sliding-window rate limiting and a circuit breaker around LLM calls.</li></ul>
+          <div class="tech-tags mono"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>PostgreSQL</span><span>Flyway</span><span>Spring Security</span><span>Resilience4j</span><span>Ollama</span></div>
+        </article>
+
         <article class="project-card" data-category="java">
           <div class="project-top">
-            <span class="project-tag mono">REAL-TIME SYSTEMS</span>
-            <a href="https://github.com/probonodev-curl" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
+            <span class="project-tag mono">NETWORKING</span>
+            <a href="https://github.com/probonodev-curl/sameSystemChatApp" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
           </div>
-          <h3>Real-Time Chat Application</h3>
-          <p class="project-summary">
-            Full-duplex desktop messaging system pairing a JavaFX desktop client with a Spring Boot backend over WebSockets and REST.
-          </p>
-          <ul class="project-bullets">
-            <li>Bi-directional WebSocket message delivery alongside REST endpoints for history &amp; session flows.</li>
-            <li>Persistent database storage for chat history across user sessions.</li>
-          </ul>
-          <div class="tech-tags mono">
-            <span>Java</span><span>Spring Boot</span><span>JavaFX</span><span>WebSocket</span><span>REST</span>
+          <h3>Socket Chat Application</h3>
+          <p class="project-summary">Console chat between a client and a server over TCP sockets.</p>
+          <ul class="project-bullets"><li>Separate reader and writer threads for two-way messaging.</li></ul>
+          <div class="tech-tags mono"><span>Java</span><span>TCP Sockets</span><span>Multithreading</span></div>
+        </article>
+
+        <article class="project-card" data-category="java">
+          <div class="project-top">
+            <span class="project-tag mono">DESKTOP</span>
+            <a href="https://github.com/probonodev-curl/IDM" target="_blank" rel="noopener noreferrer" class="project-link mono">GitHub ↗</a>
           </div>
+          <h3>Download Manager</h3>
+          <p class="project-summary">JavaFX desktop app that downloads files on background threads.</p>
+          <ul class="project-bullets"><li>Each download runs on its own thread.</li></ul>
+          <div class="tech-tags mono"><span>Java</span><span>JavaFX</span><span>Multithreading</span><span>Maven</span></div>
         </article>
 
         <!-- Project 4 -->
@@ -439,7 +453,7 @@
             <div class="skill-pills">
               <span>Python</span><span>FastAPI</span><span>Java</span><span>Spring Boot</span>
               <span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>JWT</span>
-              <span>WebSocket</span><span>SQL</span>
+              <span>WebSocket</span><span>SQL</span><span>Kafka</span><span>Spring Security</span>
             </div>
           </div>
           <div class="skill-group">
@@ -453,7 +467,7 @@
           <div class="skill-group">
             <h3 class="mono">Databases &amp; Cloud</h3>
             <div class="skill-pills">
-              <span>Redis</span><span>MongoDB</span><span>MySQL</span><span>SQLite</span>
+              <span>Redis</span><span>PostgreSQL</span><span>MongoDB</span><span>MySQL</span><span>SQLite</span>
               <span>Oracle SQL</span><span>AWS S3</span>
             </div>
           </div>
@@ -504,4 +518,3 @@
   <script src="./app.js"></script>
 </body>
 </html>
-

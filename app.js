@@ -236,12 +236,22 @@ const CORPUS = [
   {
     id: "go-academy",
     title: "Backend Intern @ Go Academy (Node.js · Express · MongoDB)",
-    text: "Eight months backend internship building REST APIs with Node.js, Express.js, and MongoDB using layered Controller Service Repository architecture. Implemented JWT authentication and bcrypt password hashing middleware, real-time WebSocket messaging, region-based and relevance-based search filtering, request validation, centralized exception handling, and Postman testing."
+    text: "Built REST APIs with Node.js, Express.js, and MongoDB using layered Controller Service Repository architecture. Implemented JWT authentication and bcrypt password hashing middleware, real-time WebSocket messaging, region-based and relevance-based search filtering, request validation, centralized exception handling, and Postman testing."
   },
   {
     id: "chat-app",
-    title: "Real-Time Chat Application (Java · Spring Boot · JavaFX · WebSocket)",
-    text: "Built a real-time chat application with a JavaFX desktop client and Spring Boot backend featuring REST and WebSocket endpoints with chat history stored in a database."
+    title: "Socket Chat Application (Java · TCP Sockets)",
+    text: "Console client and server chat over TCP sockets with separate reader and writer threads."
+  },
+  {
+    id: "medipulse",
+    title: "MediPulse (Java · Spring Boot · Kafka · Redis)",
+    text: "Event-driven lab report platform with idempotent ingestion, rule engine, rate limiting, circuit breaker and LLM explanations using synthetic data."
+  },
+  {
+    id: "idm",
+    title: "Download Manager (Java · JavaFX)",
+    text: "Desktop download manager running each download on its own thread."
   },
   {
     id: "domain-apps",
